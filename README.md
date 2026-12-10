@@ -8,8 +8,7 @@ Plataforma web integral diseñada para centralizar y automatizar la gestión de 
 
 ## 🎥 Demo del Sistema
 
-> *[Arrastra aquí tu archivo `.mp4` directamente en el editor web de GitHub o pega la URL `raw` de tu video para renderizar el reproductor.*](https://github.com/user-attachments/assets/ab5b2142-0511-49f4-b8fb-f340e572fd6a)
-
+> https://github.com/user-attachments/assets/ab5b2142-0511-49f4-b8fb-f340e572fd6a
 ---
 
 ## ✨ Funcionalidades Principales
