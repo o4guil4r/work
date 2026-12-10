@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/ab5b2142-0511-49f4-b8fb-f340e572fd6a
-
 # 🏢 Sistema de Administración Inmobiliaria
 
 Plataforma web integral diseñada para centralizar y automatizar la gestión de propiedades, control de arrendamientos, seguimiento de pagos y administración de inquilinos, potenciando la operación diaria con capacidades de inteligencia artificial.
