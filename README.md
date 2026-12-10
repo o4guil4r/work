@@ -21,9 +21,8 @@ Repositorio centralizado con demostraciones técnicas, arquitecturas y solucione
 
 1. [Sistema de Administración Inmobiliaria](#1--sistema-de-administración-inmobiliaria)
 2. [Registro Médico Digital](#2--registro-médico-digital)
-3. [Agente Asistente Inteligente (RAG / Automatización)](#3--agente-asistente-inteligente)
-4. [Sistema de Gestión para Fábrica / Producción](#4--sistema-de-gestión-para-fábrica)
-5. [Plataforma de Gestión de Viajes](#5--plataforma-de-gestión-de-viajes)
+3. [Sistema de Gestión para Fábrica / Producción](#3--sistema-de-gestión-para-fábrica)
+4. [Plataforma de Gestión de Viajes](#4--plataforma-de-gestión-de-viajes)
 
 ---
 
@@ -51,21 +50,14 @@ Plataforma web integral diseñada para centralizar la gestión de portafolios in
 
 ---
 
-### 3. 🤖 Agente Asistente Inteligente
-*(Próximamente — Video demo y diagrama de flujo en preparación)*
-* **Descripción:** Asistente conversacional basado en arquitectura RAG (Retrieval-Augmented Generation) para consulta documental automatizada y ejecución de tareas asistidas por IA.
-* **💻 Stack:** `Python` · `Vertex AI / Gemini` · `RAG` · `Vector Search`
-
----
-
-### 4. 🏭 Sistema de Gestión para Fábrica
+### 3. 🏭 Sistema de Gestión para Fábrica
 *(Próximamente — Video demo y ficha técnica en preparación)*
 * **Descripción:** Sistema orientado al control operativo, seguimiento de procesos de producción, inventarios y trazabilidad en planta.
 * **💻 Stack:** `Next.js / React` · `PostgreSQL` · `Docker`
 
 ---
 
-### 5. ✈️ Plataforma de Gestión de Viajes
+### 4. ✈️ Plataforma de Gestión de Viajes
 *(Próximamente — Video demo y ficha técnica en preparación)*
 * **Descripción:** Aplicación para planificación de itinerarios, control de reservas y organización logística de viajes.
 * **💻 Stack:** `Next.js / React` · `APIs REST` · `Cloud Run`
