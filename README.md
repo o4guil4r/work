@@ -30,7 +30,7 @@ Repositorio centralizado con demostraciones técnicas, arquitecturas y solucione
 Plataforma web integral diseñada para centralizar la gestión de portafolios inmobiliarios, control de contratos de arrendamiento, seguimiento de cobranza y administración de inquilinos, incorporando asistencia inteligente para consultas operativas.
 
 ### 🎥 Demostración
-> *Arrastra aquí el archivo `.mp4` en el editor de GitHub o pega la URL `raw` del video.*
+> https://github.com/user-attachments/assets/ab5b2142-0511-49f4-b8fb-f340e572fd6a
 
 ### 🏗️ Arquitectura y Aspectos Técnicos
 * **Arquitectura Desacoplada:** Separación clara entre la interfaz de usuario, la capa de servicios API y la persistencia relacional.
