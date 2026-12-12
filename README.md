@@ -19,7 +19,7 @@ Repositorio centralizado con demostraciones técnicas, arquitecturas y solucione
 
 ## 📂 Proyectos Personales (Demos Funcionales)
 
-1. [Sistema de Administración Inmobiliaria](#1--sistema-de-administración-inmobiliaria)
+1. [Sistema de Administración Inmobiliaria](#1--sistema-de-administración-inmobiliaria----en-producción) `🟢 En Producción`
 2. [Registro Médico Digital](#2--registro-médico-digital)
 3. [Sistema de Gestión para Fábrica / Producción](#3--sistema-de-gestión-para-fábrica)
 4. [Plataforma de Gestión de Viajes](#4--plataforma-de-gestión-de-viajes)
