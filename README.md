@@ -26,20 +26,14 @@ Repositorio centralizado con demostraciones técnicas, arquitecturas y solucione
 
 ---
 
-## 1. 🏢 Sistema de Administración Inmobiliaria
+### 1. 🏢 Sistema de Administración Inmobiliaria — `🟢 En Producción`
+Plataforma web integral en **operación activa para gestión comercial real**, diseñada para centralizar la administración de portafolios inmobiliarios, control de contratos de arrendamiento, seguimiento de cobranza y atención a inquilinos, incorporando asistencia inteligente para consultas operativas.
 
-Plataforma web integral diseñada para centralizar la gestión de portafolios inmobiliarios, control de contratos de arrendamiento, seguimiento de cobranza y administración de inquilinos, incorporando asistencia inteligente para consultas operativas.
-
-### 🎥 Demostración
-> https://github.com/user-attachments/assets/ab5b2142-0511-49f4-b8fb-f340e572fd6a
-
-### 🏗️ Arquitectura y Aspectos Técnicos
-* **Arquitectura Desacoplada:** Separación clara entre la interfaz de usuario, la capa de servicios API y la persistencia relacional.
-* **Despliegue Serverless:** Contenedorización con **Docker** y ejecución escalable bajo demanda en **Google Cloud Run**.
-* **Asistencia Operativa:** Integración de modelos generativos para consulta rápida de estatus de propiedades y contratos.
-
-### 💻 Stack Utilizado
-`Next.js` · `React` · `PostgreSQL` · `Python / Node.js` · `Docker` · `Google Cloud Run` · `Vertex AI / Gemini`
+* **🚀 Estatus & Uso Real:** Desplegado y utilizado diariamente en entorno de producción para administrar operaciones inmobiliarias reales (control de cartera, vencimientos, recibos y estados de cuenta), validando la estabilidad, integridad de datos y flujo de trabajo del sistema en escenarios reales.
+* **🎥 Demostración:**
+  > https://github.com/user-attachments/assets/ab5b2142-0511-49f4-b8fb-f340e572fd6a
+* **🏗️ Aspectos Técnicos:** Arquitectura desacoplada (Frontend + API + PostgreSQL), respaldo y restauración controlada de base de datos, despliegue contenedorizado y asistencia con modelos generativos para consultas operativas.
+* **💻 Stack:** `Next.js` · `React` · `PostgreSQL` · `Python / Node.js` · `Docker` · `Google Cloud Run` · `Vertex AI / Gemini`
 
 ---
 
